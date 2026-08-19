@@ -14,3 +14,4 @@
 REPORTE_castillo_3D.html filter=lfs diff=lfs merge=lfs -text
 
 # Texto normal (NO LFS): .md, .py, .json, .mtl, README, .gitignore, .gitattributes
+*.gif   filter=lfs diff=lfs merge=lfs -text
