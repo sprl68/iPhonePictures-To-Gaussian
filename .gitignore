@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv*/
+
+# Temporales / logs
+*.log
+*.tmp
+*.bak
+
+# Nada de esto debería aparecer aquí, pero por si acaso:
+_ARCHIVE_to_delete/
+*.tar
+
+# PNG inpaint de 48MP (~780MB, regenerables desde fotos+máscaras con los scripts) -> fuera de LFS
+05_base_reconstruccion/imagenes_inpaint/
